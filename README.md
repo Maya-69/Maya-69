@@ -14,7 +14,7 @@
   <a href="https://www.linkedin.com/in/contact-mayuresh-sawant">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:sawantmayuresh628@gmail.com">
+  <a href="mailto:sawantmayuresh2006@gmail.com">
     <img src="https://img.shields.io/badge/Email-1F6FEB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://surface-drift.vercel.app">
@@ -34,7 +34,7 @@ I'm a Computer Engineering undergrad at **Vidyalankar Institute of Technology, M
 - **Currently building:** **[SurfaceDrift](https://github.com/Maya-69/Surface-Drift)** (EASM/CTEM platform) and **[GuidanceApp](https://github.com/Sunil-Saini123/GuidanceApp)** (Final Year Project — AI-driven Android UI navigation engine).
 - **Certifications:** **ISC2 Certified in Cybersecurity (CC)** · **Oracle Cloud Infrastructure AI Foundations** · **Infosys Big Data Foundations**.
 - **Interests:** Offensive security, Wazuh/SIEM engineering, Linux sysadmin, containerized home labs, and distributed backend systems.
-- **Reach me:** `sawantmayuresh628@gmail.com`
+- **Reach me:** `sawantmayuresh2006@gmail.com`
 
 ---
 
